@@ -1,0 +1,12 @@
+{
+  "title": "HemoPuppy",
+  "description": {
+    "es": "Análisis estadístico de hemogramas y perfiles bioquímicos veterinarios a partir de informes en PDF. Funciona por completo en el navegador, sin servidor, con exportación a Excel y PDF.",
+    "en": "Statistical analysis of veterinary blood panels from PDF reports. Runs entirely in the browser, with no server, and exports to Excel and PDF.",
+    "ja": "PDFの検査報告書から犬の血液検査を統計分析します。サーバー不要でブラウザ内だけで動作し、ExcelとPDFに出力できます。"
+  },
+  "stack": ["Nextdotjs", "Typescript", "Tailwindcss", "React"],
+  "image": "/img/hemopuppy.png",
+  "url": "https://vetlab-henna.vercel.app",
+  "order": 1.5
+}
