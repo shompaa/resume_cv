@@ -1,14 +1,11 @@
 {
   "title": "Japanese N5 App",
   "description": {
-    "es": "App web para estudiar japonés (N5): lecciones, vocabulario y ejercicios. La desarrollé mientras estudiaba el idioma.",
-    "en": "Web app for studying Japanese (N5): lessons, vocabulary and exercises. I built it while learning the language.",
-    "ja": "レッスンや単語学習、練習問題を備えたWebアプリです。日本語を勉強する中で開発しました。"
+    "es": "App web para preparar el JLPT N5 en español: tests por sección, tarjetas de memoria y tabla de kanji. La desarrollé mientras estudiaba el idioma.",
+    "en": "Web app to prepare for the JLPT N5 in Spanish: tests by section, flashcards and a kanji table. I built it while learning the language.",
+    "ja": "スペイン語でJLPT N5の対策ができるWebアプリ。分野別テスト、暗記カード、漢字表があります。日本語を勉強する中で開発しました。"
   },
-  "stack": [
-    "Javascript",
-    "Html5"
-  ],
+  "stack": ["React", "Typescript", "Tailwindcss"],
   "image": "/img/japanese-n5.png",
   "url": "https://shompaa.github.io/japanese-n5/",
   "repo": "https://github.com/shompaa/japanese-n5",
