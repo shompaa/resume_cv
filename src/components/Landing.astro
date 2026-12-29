@@ -119,9 +119,9 @@ const ogImage = new URL('/img/hero.png', Astro.site).href;
           <SectionHeading eyebrow={t.projectsLabel} title={t.projectsTitle} className="projects-head mb-6">
             <a class={btn('line')} href={`${GITHUB}?tab=repositories`} target="_blank" rel="noopener noreferrer">{t.allProjects} →</a>
           </SectionHeading>
-          <div class="cards">
+          <div class="cards reveal" data-carousel>
             {projects.map(({ data: p }) => (
-              <div class="reveal">
+              <div>
                 <MediaCard layout="inset" className="h-full">
                   <MediaCardImage src={p.image} alt={p.title} className="group-data-[layout=inset]/media:h-auto group-data-[layout=inset]/media:aspect-[2/1]" />
                   <MediaCardBody>
@@ -138,6 +138,10 @@ const ogImage = new URL('/img/hero.png', Astro.site).href;
                 </MediaCard>
               </div>
             ))}
+          </div>
+          <div class="carousel-nav">
+            <button type="button" class={btn('line')} data-slide="-1" aria-label={t.prev}>←</button>
+            <button type="button" class={btn('line')} data-slide="1" aria-label={t.next}>→</button>
           </div>
         </div>
       </section>
@@ -168,6 +172,17 @@ const ogImage = new URL('/img/hero.png', Astro.site).href;
     <script>
       import { initSpotlight } from 'kozue-ui/spotlight';
       initSpotlight();
+
+      const track = document.querySelector<HTMLElement>('[data-carousel]')!;
+      const slides = [...document.querySelectorAll<HTMLButtonElement>('[data-slide]')];
+      const sync = () => {
+        const end = track.scrollWidth - track.clientWidth;
+        slides.forEach((b) => (b.disabled = b.dataset.slide === '-1' ? track.scrollLeft <= 1 : track.scrollLeft >= end - 1));
+      };
+      slides.forEach((b) => b.addEventListener('click', () => track.scrollBy({ left: Number(b.dataset.slide) * track.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })));
+      track.addEventListener('scroll', sync, { passive: true });
+      addEventListener('resize', sync);
+      sync();
 
       const el = document.querySelector<HTMLElement>('[data-typing]');
       if (el && document.documentElement.classList.contains('typing-on')) {
