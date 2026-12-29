@@ -1,0 +1,23 @@
+---
+import { buttonVariants } from 'kozue-ui';
+import '../styles/global.css';
+import { ui } from '../i18n';
+const t = ui.es;
+---
+<html lang="es" class="violet">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>{t.notFoundTitle} | Nicolás Nahuelpán</title>
+    <link rel="icon" href="/favicon.svg" />
+  </head>
+  <body class="grain grid min-h-dvh place-items-center bg-background px-6 text-foreground">
+    <main class="max-w-md">
+      <p class="font-display text-[6rem] font-bold leading-none tracking-[-.05em] text-highlight-text">404</p>
+      <h1 class="mt-4 font-display text-2xl font-semibold">{t.notFoundTitle}</h1>
+      <p class="mb-8 mt-2 text-muted-foreground">{t.notFoundText}</p>
+      <a class={buttonVariants({ variant: 'brand', size: 'lg' })} href="/">{t.back}</a>
+    </main>
+  </body>
+</html>

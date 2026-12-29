@@ -1,0 +1,12 @@
+{
+  "title": "Hibi",
+  "description": {
+    "es": "App de bienestar para el día a día: entrenamientos con cronómetro e historial, comidas, agua, check-in y metas. Multiusuario, con acceso por invitación.",
+    "en": "Day-to-day wellness app: workouts with timer and history, meals, water, check-in and goals. Multi-user, invite-only.",
+    "ja": "毎日のためのウェルネスアプリ。タイマーと履歴付きのトレーニング、食事、水分、チェックイン、目標を管理できます。招待制のマルチユーザー対応。"
+  },
+  "stack": ["Nextdotjs", "Typescript", "Tailwindcss", "Firebase"],
+  "image": "/img/hibi.png",
+  "url": "https://wellness-rose.vercel.app",
+  "order": 1
+}

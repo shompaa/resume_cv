@@ -1,0 +1,20 @@
+{
+  "company": "Great Place To Work Chile",
+  "role": {
+    "es": "Desarrollador Full-Stack",
+    "en": "Full-Stack Developer",
+    "ja": "フルスタック開発者"
+  },
+  "from": "2019-04",
+  "to": "2021-02",
+  "summary": {
+    "es": "Desarrollé productos de software con Ruby on Rails, Node.js y AWS, pensando en lo que necesitaban los usuarios. Trabajé con el equipo de Tecnologías para alinear prioridades y dar solución a clientes internos y externos, aportando a la transformación digital de la empresa.",
+    "en": "I built software products with Ruby on Rails, Node.js and AWS, focused on what users needed. I worked with the Technology team to align priorities and deliver solutions for internal and external clients, contributing to the company's digital transformation.",
+    "ja": "Ruby on Rails、Node.js、AWSでソフトウェアを開発し、ユーザーのニーズに合わせて設計。テクノロジーチームと優先順位を調整しながら社内外の顧客にソリューションを提供し、同社のデジタル変革に貢献しました。"
+  },
+  "stack": [
+    "Rubyonrails",
+    "Nodedotjs",
+    "Amazonaws"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Orquestador IA",
+  "description": {
+    "es": "Orquestador por línea de comandos que coordina agentes, subagentes, skills y modelos de IA de distintas tecnologías. Clasifica cada tarea y la delega al modelo adecuado, con hooks, registro de cada ejecución y aprobación humana antes de aplicar cambios.",
+    "en": "Command-line orchestrator that coordinates agents, subagents, skills and AI models from different providers. It classifies each task and routes it to the right model, with hooks, a log of every run and human approval before any change is applied.",
+    "ja": "コマンドラインから、エージェント、サブエージェント、スキル、さまざまな技術のAIモデルを連携させるオーケストレーター。タスクを分類して適切なモデルに振り分け、フック、実行ごとの記録、変更適用前の人による承認を備えています。"
+  },
+  "stack": [
+    "Typescript",
+    "Claude",
+    "Githubcopilot",
+    "Gnubash"
+  ],
+  "image": "/img/orquestador.png",
+  "order": 2
+}

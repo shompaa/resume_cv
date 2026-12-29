@@ -1,0 +1,16 @@
+{
+  "company": "Editrade",
+  "role": {
+    "es": "Desarrollador",
+    "en": "Developer",
+    "ja": "開発者"
+  },
+  "from": "2017-08",
+  "to": "2019-03",
+  "summary": {
+    "es": "Implementación de Importline, software de comercio exterior: toma de requerimientos, diseño de actividades en Scrum y desarrollo de módulos a medida de cada cliente.",
+    "en": "Implementation of Importline, a foreign-trade software: requirements gathering, Scrum activity design and client-tailored module development.",
+    "ja": "貿易ソフトImportlineの導入：要件定義、Scrumでのタスク設計、顧客ごとのモジュール開発。"
+  },
+  "stack": []
+}

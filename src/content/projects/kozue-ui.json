@@ -1,0 +1,14 @@
+{
+  "title": "kozue-ui",
+  "description": {
+    "es": "Sistema de diseño en React y Tailwind 4, publicado en npm: componentes accesibles, cuatro temas, textos traducibles y un Storybook donde se puede cambiar la paleta y copiar el código.",
+    "en": "Design system built with React and Tailwind 4, published on npm: accessible components, four themes, translatable texts and a Storybook where you can change the palette and copy the code.",
+    "ja": "ReactとTailwind 4で作ったデザインシステム（npmで公開）。アクセシブルなコンポーネント、4つのテーマ、翻訳可能なテキスト、パレット変更とコードコピーができるStorybookを備えています。"
+  },
+  "stack": ["React", "Typescript", "Tailwindcss", "Storybook"],
+  "image": "/img/kozue-ui.png",
+  "url": "https://shompaa.github.io/kozue-ui/",
+  "repo": "https://github.com/shompaa/kozue-ui",
+  "npm": "https://www.npmjs.com/package/kozue-ui",
+  "order": 0
+}

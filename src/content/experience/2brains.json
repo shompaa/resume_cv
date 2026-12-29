@@ -1,0 +1,23 @@
+{
+  "company": "2Brains",
+  "role": {
+    "es": "Desarrollador Front-End",
+    "en": "Front-End Developer",
+    "ja": "フロントエンド開発者"
+  },
+  "from": "2021-03",
+  "to": "2023-04",
+  "summary": {
+    "es": "Trabajé de forma externa para Clínica Alemana, Vida Security y Cencosud en proyectos de frontend y backend con JavaScript, TypeScript, NestJS, Node.js, React y Angular. Me encargué de crear componentes, hacer integraciones, escribir pruebas unitarias y desplegar en distintas plataformas cloud, siguiendo buenas prácticas.",
+    "en": "I worked as an external team member for Clínica Alemana, Vida Security and Cencosud on frontend and backend projects with JavaScript, TypeScript, NestJS, Node.js, React and Angular. I built components, did integrations, wrote unit tests and deployed to different cloud platforms, following good practices.",
+    "ja": "Clínica Alemana、Vida Security、Cencosudの案件に外部チームとして参加し、JavaScript、TypeScript、NestJS、Node.js、React、Angularでフロントエンド／バックエンドを開発。コンポーネント作成、システム連携、単体テスト、各種クラウドへのデプロイを、ベストプラクティスに沿って担当しました。"
+  },
+  "stack": [
+    "Javascript",
+    "Typescript",
+    "Nestjs",
+    "Nodedotjs",
+    "React",
+    "Angular"
+  ]
+}

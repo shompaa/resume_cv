@@ -1,0 +1,21 @@
+{
+  "company": "WOM Chile",
+  "role": {
+    "es": "Desarrollador Full-Stack",
+    "en": "Full-Stack Developer",
+    "ja": "フルスタック開発者"
+  },
+  "from": "2023-05",
+  "to": "2023-09",
+  "summary": {
+    "es": "Trabajé con React, Node.js, Next.js y NestJS en varios proyectos. Mi foco fue mejorar y optimizar aplicaciones existentes y aportar nuevas funcionalidades, cuidando la calidad y los plazos de entrega.",
+    "en": "I worked with React, Node.js, Next.js and NestJS across several projects. My focus was improving and optimizing existing applications and adding new features, while keeping quality high and deliveries on time.",
+    "ja": "React、Node.js、Next.js、NestJSを使い、複数の案件に参加。既存アプリの改善と最適化、新機能の開発を担当し、品質と納期を意識して進めました。"
+  },
+  "stack": [
+    "React",
+    "Nodedotjs",
+    "Nextdotjs",
+    "Nestjs"
+  ]
+}

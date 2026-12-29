@@ -1,0 +1,23 @@
+{
+  "company": "Xintec",
+  "role": {
+    "es": "Desarrollador Full-Stack",
+    "en": "Full-Stack Developer",
+    "ja": "フルスタック開発者"
+  },
+  "from": "2023-11",
+  "to": null,
+  "summary": {
+    "es": "Full-Stack en proyectos para empresas líderes del retail. En Falabella (FTC) lideré la creación de un design system y desarrollé y mantuve nuevos módulos con React, NestJS, GCP, GitLab y Storybook. Hoy, en Sodimac, trabajo en aplicaciones con NestJS e Ionic integradas con Google Cloud Platform, cuidando el rendimiento y la disponibilidad.",
+    "en": "Full-Stack developer on projects for leading retail companies. At Falabella (FTC) I led the creation of a design system and built and maintained new modules with React, NestJS, GCP, GitLab and Storybook. Today, at Sodimac, I work on applications built with NestJS and Ionic, integrated with Google Cloud Platform, with a focus on performance and availability.",
+    "ja": "小売大手の案件でフルスタック開発を担当。Falabella（FTC）ではReact、NestJS、GCP、GitLab、Storybookを使ったデザインシステムの構築を主導し、新規モジュールの開発・保守も担当しました。現在はSodimacで、NestJSとIonicによるアプリをGoogle Cloud Platformと連携させ、パフォーマンスと可用性を重視して開発しています。"
+  },
+  "stack": [
+    "React",
+    "Nestjs",
+    "Ionic",
+    "Googlecloud",
+    "Gitlab",
+    "Storybook"
+  ]
+}
