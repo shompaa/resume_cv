@@ -64,7 +64,8 @@ const ogImage = new URL('/img/hero.png', Astro.site).href;
     <script is:inline>
       if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('typing-on');
     </script>
-    {langs.map((l) => <link rel="alternate" hreflang={l} href={path(l)} />)}
+    <link rel="canonical" href={new URL(path(lang), Astro.site)} />
+    {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(path(l), Astro.site)} />)}
   </head>
   <body class="grain bg-background text-foreground">
     <SkipLink href="#main">{t.skip}</SkipLink>
