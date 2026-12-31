@@ -1,0 +1,12 @@
+{
+  "title": "Uchimogu",
+  "description": {
+    "es": "Sitio de recetas con buscador, categorías, favoritos y panel de administración para publicar. Tiene su propio sistema de diseño y está desplegado con PostgreSQL y almacenamiento de imágenes.",
+    "en": "Recipe site with search, categories, favourites and an admin panel for publishing. It has its own design system and runs on PostgreSQL with image storage.",
+    "ja": "検索、カテゴリー、お気に入り、投稿用の管理画面を備えたレシピサイトです。独自のデザインシステムを持ち、PostgreSQLと画像ストレージで稼働しています。"
+  },
+  "stack": ["Nextdotjs", "Typescript", "Tailwindcss", "Postgresql"],
+  "image": "/img/uchimogu.png",
+  "url": "https://uchimogu.vercel.app",
+  "order": 1.7
+}
